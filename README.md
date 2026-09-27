@@ -31,7 +31,7 @@ Selected for the FIC Research Fellowship 2026 at Shri Ram College of Commerce; o
 
 ### **C.R.A.F.T. Research Scholars Program**
 **UCLA-Affiliated** | *Content Analysis Track*  
-Conducting qualitative research at the intersection of medical humanities and public health communication. Auditing how complex scientific data are translated or stripped away in mainstream public media.
+Conducting qualitative research at the intersection of medical humanities and public health communication. Auditing how complex scientific data are translated or stripped away in mainstream public media. Completed with a live conference presentation and certificate of completion.
 
 ### **Molecular Imaging & Radionuclide Therapy**
 **Stanford Faculty-Run Mini Fellowship** | *2026 Scholar*  
@@ -45,6 +45,14 @@ Collaborating on team-based synthetic biology research, applying genetic enginee
 **Stanford University** | *Yearlong Monthly Seminar*  
 Engaging critically with primary neuroscience literature alongside Stanford faculty and peers. Exploring the biological underpinnings of memory, attention, and cognition.
 
+### **The Junior Academy**
+**New York Academy of Sciences** | *STEM Scholar | <10% Acceptance Rate*  
+Participating in a semester-long challenge focused on green retrofitting and sustainable infrastructure. Leading a team to develop solutions for reducing fossil fuel dependence in the built environment, with mentorship from industry experts.
+
+### **FXB Climate Advocates**
+**FXB Global** | *Fall 2026 Cohort*  
+Selected for FXB's Fall 2026 cohort from 21,000+ applicants, joining a global network of 4,000+ advocates across 130+ countries. Training in climate resilience and community action with partners including the Harvard FXB Center and YOUNGO. Designing a climate project for coastal Kerala, building on my award-winning marine plastic mitigation work presented at CSIR-CUSAT.
+
 ### **International Youth Neuroscience Association (IYNA) Neuroscience I & II**
 **Scholar** | *Dual-Track Asynchronous Study*  
 Collaborating on open-science initiatives translating neurological mechanisms into education frameworks. Connecting neuroscience to humanities research on digital memory and algorithmic cognition.
@@ -53,13 +61,21 @@ Collaborating on open-science initiatives translating neurological mechanisms in
 **Scholar** | *Neuroscience*  
 Engaging in advanced neuroscience research methodologies, focusing on cellular mechanisms and neural circuitry.
 
-### **Kode with Klossy**
+### **Kode With Klossy**
 **Web Development Scholar** | *May 2026 – June 2026*  
 Designed and built a web application from scratch using HTML, CSS, and JavaScript. Led front-end development across a team of three.
 
+### **Aksharam Literary Magazine**
+**Founder & Editor-in-Chief** | *September 2026 – Present*  
+Founded and lead Aksharam, a digital literary magazine rooted in the Global South and publishing writers of all ages across all genres. Editorial philosophy: hook-first, maximalist, and committed to seeing writers before their resumes. Building a community of contributors and a commitment to fair treatment and editing.
+
+### **The Green Screen**
+**Founder & Team Lead** | *September 2026 – Present*  
+Leading a team in the NYAS Junior Academy Green Retrofit challenge. Building a digital literary magazine for climate fiction about the built environment, pairing short fiction with real buildings, real retrofits, and research-backed context.
+
 ### **Substack & Public History**
 **Founder & Author** | *March 2026 – Present*  
-Founded and maintain a Substack publication of 20+ organic subscribers producing accessible, long-form technology journalism and cultural commentary on AI, digital culture, and the politics of technology.
+Founded and maintain a Substack publication producing accessible, long-form technology journalism and cultural commentary on AI, digital culture, and the politics of technology.
 
 ---
 
@@ -68,14 +84,17 @@ Founded and maintain a Substack publication of 20+ organic subscribers producing
 * **Gold as Grammar** — *100,000 Words | Draft Complete*  
   A monograph examining how women in colonial South Asia used material objects—gold, salt, cloth—as grammars of political refusal, 1900–1950.
 
+* **The Ledger** — *Live Interactive Data Visualization*  
+  A scroll-driven archive of ~100 competition entries since 2024, rendered as a mountain range with wins as peaks, losses as valleys, and pending results as stars. Built with vanilla JavaScript, GSAP ScrollTrigger, and Lenis.
+
 * **Roots, Reefs, and Restoration** — *Winner | Ocean Society of India | Presented at CSIR-CUSAT*  
   Designed a four-pillar, locally-sourced solution combining coconut-fiber nets, biofilm cascades, clay flocculation, and community action to combat microplastic pollution.
 
-* **The Debt of the Earth (DOTE)** — *AI Platform | Climate Finance | Proposed to NY Climate Exchange*  
+* **The Debt of the Earth (DOTE)** — *AI Platform | Climate Finance*  
   Developing an AI-powered platform that quantifies the relationship between colonial-era resource extraction and contemporary climate vulnerability.
 
-* **Jargonaut** — *AI Platform Concept | Proposed to Moonshot Awards*  
-  An AI platform translating institutional language in central bank policies, public health data, and legal documents into plain-language summaries.
+* **Jargonaut** — *AI Platform | Language & Institutions*  
+  An AI platform translating institutional language in central bank policies, public health data, and legal documents into plain-language summaries. Currently seeking early-stage funding and technical collaborators.
 
 ---
 
@@ -92,7 +111,9 @@ Founded and maintain a Substack publication of 20+ organic subscribers producing
 
 ## HONORS & AWARDS
 
-* **John Locke Global Essay Prize** — 2025: High Commendation; 2026: Shortlisted *(Top 17.5% of 100,000+ entries from 183 countries)*
+* **John Locke Global Essay Prize** — Politics Finalist 2026 *(Top echelon of 100,000+ entries from 183 countries)*; History High Commendation 2025
+* **New York Times Student Essay Contest** — Winner (1 of 35 from 3,000+ entries)
+* **Foyle Young Poets of the Year Award** — Commended Winner (Top 85 of 15,000+)
 * **Queen's Commonwealth Essay Competition** — Silver Award recipient
 * **Korea Centre Essay Contest** — First Place *(High School Division)*
 * **EJCA Haiku Competition** — First Place, Under-16
@@ -107,23 +128,17 @@ Founded and maintain a Substack publication of 20+ organic subscribers producing
 
 ## RESEARCH PAPERS
 
+* **Staircase to Healing: Autoethnography, Somatic Memory, and the Limits of Recovery in Trauma Theory** — *Preprint, SSRN, 2026*  
+  DOI: 10.2139/ssrn.7441583
+
+* **The Epistemic Censorate: Reviving Imperial China's Audit Institutions for Democratic Accountability** — *Preprint, SSRN, 2026; under review at Governance*  
+  DOI: 10.2139/ssrn.7436398
+
 * **The Fractured Ladder** — *Working paper (2026)*  
   Developed the theoretical framework of "power-based technological change," analysing how AI erodes worker bargaining power.
 
 * **The Silence Premium** — *Working paper (2026)*  
   Quantitative study documenting pre-announcement drift in equity, bond, and currency markets.
-
-* **Staircase to Healing** — *Working paper (2025)*
-
----
-
-## GRANT PROPOSALS
-
-* **Center for Humane Technology (CHT) Emerging Voices Fellowship**  
-  Proposed *"The Collapse of Genre: How the Conversational Interface Is Rewiring Human Knowledge."* Seeking $30,000 stipend + public platform.
-
-* **Moonshot Awards**  
-  Proposed *Jargonaut*, an AI platform translating institutional language into plain-language summaries.
 
 ---
 
@@ -135,6 +150,7 @@ Founded and maintain a Substack publication of 20+ organic subscribers producing
 | **Nethernet** | A 3D internet archaeology engine using Three.js and the Wayback Machine API. | [Live &rarr;](https://nethernet.vercel.app/) |
 | **Research Log** | A public record of what I'm learning, building, and figuring out in real time. | [Live &rarr;](https://research-log-delta.vercel.app/) |
 | **Offtrack** | An AI-powered diagnostic tool that turns Spotify listening history into a brutally honest self-portrait. | [Live &rarr;](https://anwitadpillai.github.io/offtrack/) |
+| **The Ledger** | A live interactive archive of ~100 competition entries since 2024, rendered as a scroll-driven mountain range. | [Live &rarr;](https://anwitadpillai.github.io/portfolio/) |
 
 ---
 

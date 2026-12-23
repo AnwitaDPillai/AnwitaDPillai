@@ -1,251 +1,103 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Nirmaathri — Anwita D. Pillai. I make the familiar strange." width="100%"/>
+<a href="./header.svg">
+  <img src="./header.svg" alt="Anwita D Pillai — Nirmaathri — I make the familiar strange." width="100%" />
+</a>
 
-<br/>
+<br />
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-visit-7D876B?style=flat-square)](https://anwitadpillai.github.io/portfolio/)
-[![Substack](https://img.shields.io/badge/SUBSTACK-read-B97870?style=flat-square)](https://anwitadpillai.substack.com/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-connect-8C9B9A?style=flat-square)](https://www.linkedin.com/in/anwita-d-pillai/)
-[![Email](https://img.shields.io/badge/EMAIL-write-D3B69B?style=flat-square)](mailto:anwitadpillai007@gmail.com)
-
-**Researcher · Writer · Builder**  
-*Kochi, Kerala, India*
+`NO. 001 / ARCHIVE` &nbsp;·&nbsp; [Substack](https://anwitadpillai.substack.com/) &nbsp;·&nbsp; [Instagram @nirmaathri](https://www.instagram.com/nirmaathri/) &nbsp;·&nbsp; `anwitadpillai007@gmail.com`
 
 </div>
 
 ---
 
-> My subject is the machinery underneath ordinary life: the habits, hierarchies and assumptions that settle so comfortably around us that we mistake them for furniture.
+> *“My subject is the machinery underneath ordinary life, the habits and hierarchies that settle so comfortably around us that we come to mistake them for furniture.”*
 
-I work across **history, computational social science, technology, politics, economics and culture**. I move between archives and datasets, literary criticism and code, asking how systems classify people, distribute opportunity, preserve power and decide what counts as knowledge.
+I am a historian, researcher, and writer working across **history, technology, politics, economics, and culture**. At present I am writing ***Gold as Grammar*** (~100,000 words), a monograph on how women in colonial South Asia (1900–1950) pressed gold, salt, and cloth into grammars of political refusal—with guidance from historian Manu S. Pillai. I also write poetry, which is just history with the citations removed.
 
-I make research into essays, experiments, tools and public-facing projects. I read footnotes for fun and hold grudges on behalf of dead people. I also write poetry, which is just history with the citations removed.
+<a href="./pillars-matrix.svg">
+  <img src="./pillars-matrix.svg" alt="Interactive Editorial Pillars & Active Systems Matrix" width="100%" />
+</a>
 
-## Current inquiries
+---
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## Selected Code & Research Systems
 
-**01 / Language & access**
+<a href="./systems-ledger.svg">
+  <img src="./systems-ledger.svg" alt="Interactive Index of Coding Projects and Research Instruments" width="100%" />
+</a>
 
-How does institutional language quietly decide who can participate? I study the linguistic architecture of hiring, public communication and bureaucratic systems.
+| System / Instrument | Medium & Stack | Scope |
+| :--- | :--- | :--- |
+| **The Disclosure Delta** | AI Safety · Interactive Web · CSV | Source-linked database across 5 AI-agent incidents, 30 claims, 17 sources, and 13 assessed relationships. |
+| **The Ledger** | Data Viz · Scroll Archive | ~100 submissions since 2024 (plus works back to 2017) rendered as peaks, valleys, and stars in flight. |
+| **Phenotype** | Game Theory Engine | Models resource competition and emergent behaviors. |
+| **Offtrack** | React · Node.js · Groq API | AI-powered Spotify diagnostic tool. |
+| **Nethernet** | Three.js · Wayback Machine API | 3D web archaeology across archived internet strata. |
+| **Jargonaut** *(Upcoming)* | NLP / Diplomatic AI | Maps strategic opacity and audience-dependent ambiguity in institutional texts. |
+| **Debt of the Earth (DOTE)** *(Upcoming)* | Research / AI | Quantifies historical colonial extraction and climate debt in diplomatic negotiations. |
 
-</td>
-<td width="50%" valign="top">
+---
 
-**02 / Technology & power**
-
-What happens when automated systems inherit human assumptions? My work looks at AI, labour markets, evidence, accountability and the institutions around emerging technology.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**03 / History & material life**
-
-How do ordinary objects become instruments of political action? My historical work follows material culture, colonial extraction, women's protest and the afterlives of archives.
-
-</td>
-<td width="50%" valign="top">
-
-**04 / Ecology & public life**
-
-How can local knowledge and public institutions make environmental action more equitable? I work on marine conservation, urban biodiversity and climate communication.
-
-</td>
-</tr>
-</table>
-
-## Selected research
-
-<sub>WORKING PAPERS · PREPRINTS · ACTIVE STUDIES</sub>
-
-### The Silent Gatekeeper
-**AI-generated hiring language and labour-market access** · *Ongoing*
-
-An NLP and labour-economics study of how AI adoption may reshape the language of job advertisements and the accessibility of work. The project examines readability, occupational jargon, credential language and gendered wording, with a planned staggered difference-in-differences analysis and a four-arm field experiment. I am developing an open-source Linguistic Accessibility Score. OpenAI Economic Research invited use of its country-and-quarter O*NET work-activity dataset.
-
-### Initial-Condition Variability in Elementary Cellular Automata
-**Preprints.org · October 2026**
-
-An empirical study of all 256 Wolfram elementary cellular automata rules, using 100 random initial seeds per rule, width 200 and 200 time steps. I measured outcome complexity with normalized LZ78 and tested whether local rule descriptors predicted variability. Their predictive power was weak (five-fold cross-validated ridge \(R^2 = 0.0157\)); the analysis also found repeatable associations between LZ complexity and density.
-
-### When Does a Biological Image Stop Being Trustworthy?
-**Computational microscopy · Ongoing**
-
-Investigating how noise, blur, compression and resolution affect cell-segmentation accuracy, and whether distortions produce systematic errors for particular cell sizes, shapes or brightness levels. A further question: can an image-quality score warn us when a segmentation result is likely to fail?
-
-### The Epistemic Censorate
-**SSRN · September 2026**
-
-A proposal for a sortition-selected citizen oversight body with subpoena authority and public reporting mandates. It adapts historical Censorate audit mechanisms and deliberative-democratic design to address gaps in executive and administrative monitoring between elections.
-
-### Staircase to Healing
-**SSRN · September 2026**
-
-An autoethnographic and theoretical inquiry into somatic memory, trauma and the limits of closure-driven recovery models. It treats healing as an ongoing, porous revision of personal narrative rather than a simple endpoint.
+## Publications & Preprints
 
 <details>
-<summary><strong>More research and academic work</strong></summary>
+<summary><strong>Research &amp; Preprints</strong> — Cellular automata, epistemic audit theory, trauma &amp; NLP</summary>
 
-- **Uncertainty in the News: Commercial vs. State-Funded Vaccine Reporting** — UCLA-affiliated C.R.A.F.T. research. Comparative content analysis of four vaccine-efficacy articles across five linguistic uncertainty features; achieved 83.4% inter-coder reliability. Trained in R and Web of Science.
-- **From Cyclotrons to Code: A Material History of Molecular Imaging** — Stanford Mini Fellowship on Molecular Imaging Techniques; first-place research presentation.
-- **A living bacterial biosensor for persistent infection** — Co-authored a 12-page synthetic-biology research proposal through Stanford's iGEM Bioengineering Research Program.
-- **The Fractured Ladder** — Working paper developing a framework of power-based technological change and the effects of AI on worker bargaining power.
-- **The Silence Premium** — Working paper examining pre-announcement drift across equity, bond and currency markets.
+- **Initial-Condition Variability in Elementary Cellular Automata** (*Preprints.org*, Oct 2026) — Normalized LZ78 complexity across all 256 Wolfram rules (100 seeds, 200×200) & Gaussian mixture density associations.
+- **The Epistemic Censorate** (*SSRN*, Sep 2026) — Sortition-selected citizen oversight adapting Imperial China’s audit institutions (22-page preprint).
+- **Staircase to Healing** (*SSRN*, Sep 2026) — Autoethnography, somatic memory, and limits of closure-driven trauma models (11-page study).
+- **The Silent Gatekeeper** *(Ongoing)* — AI hiring language, O\*NET work-activity framing, Callaway & Sant’Anna DiD, and open Linguistic Accessibility Score.
+- **When Does a Biological Image Stop Being Trustworthy?** *(Ongoing)* — Noise, blur, compression, and resolution effects on cell-segmentation reliability.
 
 </details>
 
-## Things I've built
+<details>
+<summary><strong>Essays, Fiction &amp; Poetry</strong> — NYT, The Suburban Review, THE WEEK, MEG, Foyle</summary>
 
-<sub>CODE · INTERACTIVE RESEARCH · DIGITAL EXPERIMENTS</sub>
+- *Growing Up With AI* — **The New York Times Learning Network** (Feb 2026; Featured Winner, 1 of 35 / 2,500+).
+- *False Positive* — **The Suburban Review**, Issue #40 (Dec 2025; 7-part speculative/metafictional study).
+- *Malayalam Cinema’s Biggest Stars Have No Faces* — **THE WEEK** (Forthcoming; commissioned 2,000-word feature on subtitling economics).
+- *The Afterlife of a Word* — **Museum Ethnographers Group Blog** (Forthcoming; colonial catalogue labels & multi-voice records).
+- *Marginalia* — **Foyle Young Poets Anthology 2025** (Forthcoming; Commended, Top 85 / 28,300+ entries).
+- *The Unexotic* — **Hindu College Gazette, DU**; *Moon Fall* — **Sapno Ki Udaan** (MoE, India); *EJCA Spring Haiku* (2025, 1st Place Youth).
 
-<table>
-<tr>
-<td width="50%" valign="top">
+</details>
 
-### [The Disclosure Delta](https://anwitadpillai.github.io/the-disclosure-delta/)
+---
 
-**AI safety · Evidence infrastructure**
+## Honours, Fellowships &amp; Dispatches
 
-A research project tracking how public accounts of AI-agent incidents change as new evidence emerges. Built a source-linked database covering five incidents, 30 claims, 17 sources and 13 assessed relationships, alongside an interactive platform for incident timelines, claim comparisons, evidence classifications and CSV export.
+<a href="./honours-index.svg">
+  <img src="./honours-index.svg" alt="Interactive Honours, Fellowships & Institutional Index" width="100%" />
+</a>
 
-</td>
-<td width="50%" valign="top">
+<details>
+<summary><strong>Full Honours &amp; Awards Ledger</strong> (International &amp; National)</summary>
 
-### [Nethernet](https://nethernet.vercel.app/)
+- **John Locke Global Essay Competition** — High Commendation (2025, History Q1) &amp; Very High Commendation, top 1% (2026, Politics Q3; nominated for publication).
+- **Queen’s Commonwealth Essay Competition** — Two-time Silver Award (2025, 2026; 107,274 combined entries).
+- **NYT Learning Network — Growing Up With A.I.** — Featured Winner (2026, 1 of 35 / 2,500+).
+- **Foyle Young Poets of the Year Award** — Commended Poet (2025, Top 85 / 28,300+).
+- **Stanford Mini Fellowship on Molecular Imaging** — 1st Place Research Presentation (2026).
+- **Pulitzer Center Local Letters Forum** — Student Speaker (2026, 1 of 27 / ~1,800).
+- **Korea Centre–UniKorea Foundation** — National Rank 1 (2025).
+- **EJCA Spring Haiku Contest** — 1st Place Youth (2025).
+- **The Fountain Magazine** — Top 10 (2025) · **Waterman Fund** — Finalist (2025) · **Perse Aristotelian** — Highly Commended (2024) · **Oxford Scholastica** — Highly Commended (2025).
+- **National:** OSI Marine Presentation (3rd Place, CSIR–CUSAT) · ICAR–CIFT (1st Place) · IMD 150th Meteorological Olympiad (State Rank 2) · VVM (Top 25 Kerala) · ICAI Commerce Olympiad (AIR 13) · Veer Baal Diwas (Rank 13) · SBI Bank Day Finalist (2026).
 
-**Three.js · Digital archaeology**
+</details>
 
-A 3D web-archaeology experiment using the Wayback Machine API to explore the internet as a landscape of memory, disappearance and reconstruction.
+<details>
+<summary><strong>Research, Editorial &amp; Civic Roles</strong></summary>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+- **Stanford iGEM Bioengineering Research Program (SIBRP)** · **Stanford Medicine Neurosurgery Journal Club** · **UCLA Volunteer Center (Art MEDified)** · **NYAS Junior Academy** (Founder/Lead, *The Green Screen*) · **sci-MI** · **IYNA**.
+- **SRCC Finance Research Fellowship** (&lt;10% acceptance) · **FXB Climate Advocates** (Butterfly Balcony Initiative, Kerala) · **IU Kelley Women’s Leadership Institute** · **Girls With Impact** · **Kode With Klossy** · **Girls Who Code**.
+- **Youth Economy Lab** (Correspondent) · **Aksharam Literary Magazine** (Founder &amp; Editor-in-Chief, Alpha) · **Substack &amp; @nirmaathri** · **UNICEF U-Report** · **Smithsonian Transcription Centre** · **Kendriya Vidyalaya Ernakulam**.
 
-### [Phenotype](https://anwitadpillai.github.io/phenotype-abm/)
+</details>
 
-**Agent-based modelling · Game theory**
+---
 
-An interactive evolutionary game-theory engine exploring resource competition and emergent behaviour.
-
-</td>
-<td width="50%" valign="top">
-
-### [Offtrack](https://anwitadpillai.github.io/offtrack/)
-
-**React · Node.js · Groq API**
-
-An AI-powered Spotify diagnostic that turns listening history into a rather candid self-portrait.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [The Ledger](https://anwitadpillai.github.io/portfolio/)
-
-**Data visualisation · GSAP**
-
-An interactive archive of roughly 100 competitions, applications, fellowships and projects since 2024. A scroll-driven mountain range: wins as peaks, losses as valleys, pending results as stars still in flight.
-
-</td>
-<td width="50%" valign="top">
-
-### The Green Screen
-
-**Climate communication · NYAS Junior Academy**
-
-A six-person international team building a climate-fiction magazine, a retrofit-building database and a recorded reading community. We are exploring how narrative and technical framing influence interest in green retrofits.
-
-</td>
-</tr>
-</table>
-
-## Writing & public work
-
-I write about the stories hidden inside systems: the politics of translation, the cultural life of technology, the material history of resistance and the people made invisible by institutional categories.
-
-| Work | Publication | Subject |
-|---|---|---|
-| **Growing Up With AI** | *The New York Times Learning Network* · 2026 | Human memory, generative AI and creative friction |
-| **False Positive** | *The Suburban Review*, Issue 40: *Untrue* · 2025 | Speculative fiction, confabulation and shared memory |
-| **The Unexotic: On the Global South and the Politics of Being Ordinary** | *Hindu College Gazette* | Cultural gatekeeping and the politics of representation |
-| **Marginalia** | *The Poetry Society — Foyle Young Poets Anthology 2025* | Experimental poetry and editorial dissection |
-| **Moon Fall** | *Sapno Ki Udaan*, Ministry of Education, India | Published fiction |
-| **The Afterlife of a Word** | *Museum Ethnographers Group* · Forthcoming | Colonial terminology and digital museum catalogues |
-| **Malayalam Cinema's Biggest Stars Have No Faces** | *THE WEEK* · Commissioned, forthcoming | Uncredited subtitlers and the economics of translation |
-
-I am also writing **Gold as Grammar**, a roughly 100,000-word monograph on how women in colonial South Asia (1900–1950) used gold, salt and cloth as grammars of political refusal.
-
-[Longer essays and dispatches →](https://anwitadpillai.substack.com/)
-
-## Selected recognition
-
-<sub>A FEW MILESTONES, NOT THE WHOLE LEDGER</sub>
-
-- **John Locke Global Essay Competition (2026)** — Very High Commendation in Politics, top 1% of 100,000+ essays; nominated for publication. Also received High Commendation in History (2025).
-- **The New York Times Learning Network (2026)** — Featured Winner, one of 35 selected from 2,500+ submissions.
-- **Foyle Young Poets of the Year Award (2025)** — Commended Poet; one of 85 selected from 28,300+ entries across 135 countries.
-- **Queen's Commonwealth Essay Competition (2025 & 2026)** — Two-time Silver Award recipient.
-- **Korea Centre–UniKorea Foundation Essay Competition (2025)** — National Rank 1; ₹15,000 first prize.
-- **Stanford Mini Fellowship on Molecular Imaging (2026)** — First place, research presentation conference.
-- **The Fountain Magazine Essay Competition (2025)** — Top Ten.
-- **16th Waterman Fund Essay Contest (2025)** — One of 13 finalists.
-- **Perse School Aristotelian Award (2024)** — Highly Commended; top five in Arts & Humanities.
-- **Pulitzer Center Local Letters for Global Change (2026)** — Selected as one of 27 student speakers from approximately 1,800 participants; presented on coastal livelihoods and climate adaptation in Kochi.
-- **Ocean Society of India (2024)** — Third place, national marine-science presentation; presented *Roots, Reefs, and Restoration* at CSIR–CUSAT.
-- **ICAR–CIFT Foundation Day Essay Competition (2025)** — First place.
-- **National Meteorological Olympiad (2024–25)** — Kerala State Rank 2; selected as a state representative for the national finals.
-- **ICAI Commerce Olympiad (2024–25)** — All-India Rank 13.
-
-## Work beyond the screen
-
-- **Aksharam** — Founder and Editor-in-Chief of an upcoming literary magazine rooted in the Global South, building its editorial infrastructure and contributor community around ethical publishing and fair creative labour.
-- **Butterfly Balcony Initiative** — FXB Climate Advocates project in Kerala. Introduced 12 plants across 12 varieties (four host-plant and eight flowering-plant varieties), engaged 10 households and 20 people directly, reached approximately 35 people, and shared two educational resources. The longer-term ambition is connected household pollinator habitats.
-- **Roots, Reefs, and Restoration** — An Ernakulam-focused, ten-intervention microplastic mitigation framework pairing locally grounded filtration ideas with community implementation and trade-off analysis.
-- **Pleiades** — An upcoming conservation initiative combining environmental storytelling, creative workshops, anthologies and advocacy resources.
-- **Jargonaut** — An emerging research and technology concept exploring strategic ambiguity and audience-dependent meaning in institutional and diplomatic language.
-- **Debt of the Earth** — An emerging research initiative examining colonial extraction, climate vulnerability and the measurement of climate debt.
-
-## A few tools in the drawer
-
-<sub>LANGUAGES · FRAMEWORKS · METHODS</sub>
-
-**Python** / research & analysis  
-**JavaScript** / interactive systems  
-**React · Node.js** / web applications  
-**Three.js** / spatial web  
-**R** / content analysis  
-**HTML · CSS** / interface design
-
-NLP, computational analysis, agent-based modelling, data visualisation, GSAP, the Groq API, Web of Science and archival research also find their way into the work.
-
-The tools change; the questions tend to stay.
-
-## GitHub, in motion
-
-<sub>CODE IS THE WORKBENCH, NOT THE WHOLE EXHIBIT.</sub>
-
-The repositories here hold experiments in computational research, interactive storytelling and small tools for asking better questions. The contribution graph and pinned repositories on this profile are the most reliable live view of what is being built.
-
-
-## Elsewhere
-
-- **Portfolio:** [anwitadpillai.github.io/portfolio](https://anwitadpillai.github.io/portfolio/)
-- **Substack:** [anwitadpillai.substack.com](https://anwitadpillai.substack.com/)
-- **Instagram:** [@nirmaathri](https://www.instagram.com/nirmaathri/)
-- **LinkedIn:** [Anwita D. Pillai](https://www.linkedin.com/in/anwita-d-pillai/)
-- **Email:** [anwitadpillai007@gmail.com](mailto:anwitadpillai007@gmail.com)
-
-For editorial, research and thoughtful technical collaborations, feel free to write.
-
-<div align="center">
-<br/>
-<img src="assets/footer.svg" alt="Nirmaathri — notes from underneath ordinary life." width="100%"/>
-<sub>Still looking closer. Still making things.</sub>
-</div>
+<sub>Colophon: Set in archival editorial registers (`#f1efe9` cream, `#161614` charcoal, `#BF3928` annotation red). Click any SVG above to inspect the full vector sheet.</sub>

@@ -5,255 +5,331 @@
 
 <br />
 
-[Portfolio](https://anwitadpillai.github.io/portfolio/)　·　
-[Substack](https://anwitadpillai.substack.com/)　·　
-[Instagram](https://www.instagram.com/nirmaathri/)　·　
-[LinkedIn](https://www.linkedin.com/in/anwita-d-pillai/)　·　
-[Email](mailto:anwitadpillai007@gmail.com)
+<a href="https://anwitadpillai.github.io/portfolio/">PORTFOLIO</a>
+&nbsp; / &nbsp;
+<a href="https://anwitadpillai.substack.com/">WRITING</a>
+&nbsp; / &nbsp;
+<a href="https://www.instagram.com/nirmaathri/">INSTAGRAM</a>
+&nbsp; / &nbsp;
+<a href="https://www.linkedin.com/in/anwita-d-pillai/">LINKEDIN</a>
+&nbsp; / &nbsp;
+<a href="mailto:anwitadpillai007@gmail.com">CONTACT</a>
 
-<br />
+<br /><br />
 
-**RESEARCHER / WRITER / BUILDER**
-
-*Kochi, India*
+<sub>HISTORIAN · WRITER · RESEARCHER · BUILDER</sub>
 
 </div>
 
+<br />
+
+I make the familiar strange.
+
+I'm interested in the machinery underneath ordinary life: the habits, hierarchies and assumptions that settle so comfortably around us that we come to mistake them for furniture.
+
+My work moves between history, technology, politics, economics and culture. I read archives, interrogate datasets, write essays and build tools, following questions about how power operates and whose experiences disappear in the process.
+
+Currently, I'm writing *Gold as Grammar*, a roughly 100,000-word monograph on how women in colonial South Asia used gold, salt and cloth as grammars of political refusal.
+
 ---
 
-> My subject is the machinery underneath ordinary life: the habits and hierarchies that settle so comfortably around us that we come to mistake them for furniture.
+<div align="center">
+<img src="./pillars-matrix.svg" alt="Research interests and intellectual pillars" width="100%" />
+</div>
 
-I work across history, technology, politics, economics and culture. My research moves between archives and datasets, literary criticism and code, examining the systems and assumptions that shape ordinary life.
+## Selected work
 
-Currently, I am writing *Gold as Grammar*, a roughly 100,000-word monograph on how women in colonial South Asia (1900–1950) used gold, salt and cloth as grammars of political refusal. The project has received guidance and feedback from historian Manu S. Pillai.
+A few projects that represent the questions I keep returning to.
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<img src="./pillars-matrix.svg" alt="Research interests and intellectual themes" width="100%" />
-
-## Research
-
-*Selected papers, working studies and research questions.*
+**01 / AI & LABOUR**
 
 ### The Silent Gatekeeper
 
-`NLP` `LABOUR ECONOMICS` `AI & WORK` · Ongoing
+How does AI change the language of employment, and who gets excluded when it does?
 
-An investigation into how AI-generated hiring language may reshape labour-market access. The study examines readability, occupational jargon, credential language and gendered wording using O*NET and Lightcast data.
+An ongoing NLP and labour-economics study of AI-generated hiring language, occupational jargon, readability and gendered wording.
 
-Planned methods include staggered difference-in-differences analysis and an AEA-registered experiment. The project is also developing an open-source Linguistic Accessibility Score. OpenAI Economic Research invited use of its country-and-quarter O*NET work-activity dataset.
+<sub>PYTHON · NLP · O*NET · LIGHTCAST</sub>
 
-### Initial-Condition Variability in Elementary Cellular Automata
+</td>
+<td width="50%" valign="top">
 
-`COMPUTATIONAL COMPLEXITY` `CELLULAR AUTOMATA` · Preprint, October 2026
+**02 / AI SAFETY**
 
-An empirical study of all 256 Wolfram elementary cellular automata rules, using 100 random initial states per rule, width 200 and 200 updates. The study measures trajectory complexity using normalized LZ78 and tests whether local rule descriptors predict variability.
+### <a href="https://anwitadpillai.github.io/the-disclosure-delta/">The Disclosure Delta ↗</a>
 
-The predictive result was weak (five-fold cross-validated ridge \(R^2 = 0.0157\)); the analysis also explores density and complexity associations.
+How do accounts of AI-agent incidents change as evidence emerges?
 
-[Read preprint](https://www.preprints.org/manuscript/202610.1731)
+An interactive evidence platform connecting five incidents, 30 claims and 17 sources through 13 assessed relationships.
 
-### The Epistemic Censorate
+<sub>EVIDENCE INFRASTRUCTURE · INTERACTIVE WEB</sub>
 
-`DEMOCRATIC ACCOUNTABILITY` `POLITICAL THEORY` · SSRN, September 2026
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-A proposal for a sortition-selected citizen oversight body with subpoena authority and public reporting requirements. It adapts historical Censorate mechanisms and deliberative-democratic design to address gaps in institutional accountability.
+**03 / COMPUTATIONAL SYSTEMS**
 
-[Read paper](https://ssrn.com/abstract=7436398)
+### Elementary Cellular Automata
 
-### Staircase to Healing
+Can local rule descriptors predict the variability of complex systems?
 
-`TRAUMA THEORY` `AUTOETHNOGRAPHY` · SSRN, September 2026
+An empirical study of all 256 Wolfram elementary cellular automata rules, using 100 initial seeds per rule and normalized LZ78 complexity.
 
-An inquiry into somatic memory, trauma and the limits of closure-driven models of recovery.
+<sub>COMPUTATIONAL MODELLING · LZ78 · RIDGE REGRESSION</sub>
 
-### When Does a Biological Image Stop Being Trustworthy?
+<a href="https://www.preprints.org/manuscript/202610.1731">Read the preprint ↗</a>
 
-`COMPUTATIONAL MICROSCOPY` `IMAGE ANALYSIS` · Ongoing
+</td>
+<td width="50%" valign="top">
 
-A study of how noise, blur, compression and resolution affect cell-segmentation reliability, including whether image-quality measures can anticipate segmentation failure.
+**04 / HISTORY & POLITICAL THEORY**
 
----
+### <a href="https://ssrn.com/abstract=7436398">The Epistemic Censorate ↗</a>
 
-## Things built
+What might democratic accountability look like between elections?
 
-*Software, interactive research and digital experiments.*
+A proposal for a sortition-selected citizen oversight body, adapting Imperial China's Censorate mechanisms and deliberative-democratic design.
 
-<img src="./systems-ledger.svg" alt="Index of software projects and research instruments" width="100%" />
+<sub>POLITICAL THEORY · INSTITUTIONAL DESIGN</sub>
 
-### The Disclosure Delta
+</td>
+</tr>
+</table>
 
-`AI SAFETY` `EVIDENCE INFRASTRUCTURE`
+## Things I've built
 
-A source-linked platform tracking how public accounts of AI-agent incidents change as new evidence emerges. Its database covers five incidents, 30 claims, 17 sources and 13 assessed relationships, with timelines, claim comparisons, evidence classifications and CSV export.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-[Explore project](https://anwitadpillai.github.io/the-disclosure-delta/)
+### <a href="https://nethernet.vercel.app/">Nethernet ↗</a>
 
-### Nethernet
+A 3D exploration of the internet as an archaeological landscape, built around the Wayback Machine.
 
-`THREE.JS` `DIGITAL ARCHAEOLOGY`
+<sub>THREE.JS · DIGITAL ARCHAEOLOGY</sub>
 
-A 3D web-archaeology experiment exploring the internet as a landscape of memory, disappearance and reconstruction through the Wayback Machine.
+</td>
+<td width="50%" valign="top">
 
-[Explore project](https://nethernet.vercel.app/)
-
-### Phenotype
-
-`AGENT-BASED MODELLING` `GAME THEORY`
+### <a href="https://anwitadpillai.github.io/phenotype-abm/">Phenotype ↗</a>
 
 An interactive game-theory engine exploring resource competition and emergent behaviour.
 
-[Explore project](https://anwitadpillai.github.io/phenotype-abm/)
+<sub>AGENT-BASED MODELLING · GAME THEORY</sub>
 
-### Offtrack
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-`REACT` `NODE.JS` `GROQ API`
+### <a href="https://anwitadpillai.github.io/offtrack/">Offtrack ↗</a>
 
 An AI-powered Spotify diagnostic that turns listening history into a rather candid self-portrait.
 
-[Explore project](https://anwitadpillai.github.io/offtrack/)
+<sub>REACT · NODE.JS · GROQ API</sub>
+
+</td>
+<td width="50%" valign="top">
 
 ### The Ledger
 
-`DATA VISUALISATION` `GSAP`
+An interactive archive of roughly 100 competitions, applications, fellowships and projects since 2024. Wins become peaks, losses valleys, and pending results stars still in flight.
 
-An interactive visual archive of approximately 100 competitions, applications, fellowships and projects since 2024, rendered as peaks, valleys and stars still in flight.
+<sub>DATA VISUALISATION · GSAP</sub>
 
-[View portfolio](https://anwitadpillai.github.io/portfolio/)
+<a href="https://anwitadpillai.github.io/portfolio/">View portfolio ↗</a>
 
-### In development
+</td>
+</tr>
+</table>
 
-**Jargonaut** — An emerging NLP research concept exploring strategic opacity and audience-dependent ambiguity in institutional and diplomatic language.
+<details>
+<summary><strong>Other projects and developing ideas</strong></summary>
 
-**Debt of the Earth** — A developing research initiative examining colonial extraction, climate vulnerability and the measurement of climate debt.
+- **The Green Screen** — A six-person international NYAS Junior Academy team developing a climate-fiction magazine, retrofit-building database and reading community.
+- **When Does a Biological Image Stop Being Trustworthy?** — Computational microscopy research into image distortions and cell-segmentation reliability.
+- **Jargonaut** — An emerging NLP system for studying strategic opacity and audience-dependent ambiguity in institutional and diplomatic language.
+- **Debt of the Earth** — A developing research initiative on colonial extraction, climate vulnerability and climate debt.
+- **Pleiades** — A planned conservation initiative combining environmental storytelling, creative workshops and advocacy resources.
 
-**The Green Screen** — A six-person international team developing a climate-fiction magazine, retrofit-building database and reading community through the NYAS Junior Academy.
+</details>
 
 ---
 
-## Writing & publications
+## Writing
 
-*Essays, criticism, fiction and poetry.*
+I write about the stories hidden inside systems: the politics of translation, the cultural life of technology, the material history of resistance, and the people made invisible by institutional categories.
 
 | Work | Publication |
 |:--|:--|
-| Growing Up With AI | The New York Times Learning Network, 2026 |
-| False Positive | The Suburban Review, Issue 40, 2025 |
-| The Unexotic | Hindu College Gazette |
-| Marginalia | Foyle Young Poets Anthology, 2025 |
-| Moon Fall | Sapno Ki Udaan, Ministry of Education |
-| Malayalam Cinema's Biggest Stars Have No Faces | THE WEEK, commissioned and forthcoming |
-| The Afterlife of a Word | Museum Ethnographers Group, forthcoming |
+| *Growing Up With AI* | **The New York Times Learning Network** |
+| *False Positive* | **The Suburban Review**, Issue 40 |
+| *The Unexotic* | **Hindu College Gazette**, University of Delhi |
+| *Marginalia* | **Foyle Young Poets Anthology 2025** |
+| *Moon Fall* | **Sapno Ki Udaan**, Ministry of Education |
+| *The Afterlife of a Word* | **Museum Ethnographers Group**, forthcoming |
+| *Malayalam Cinema's Biggest Stars Have No Faces* | **THE WEEK**, commissioned, forthcoming |
 
-**Growing Up With AI** was selected as a Featured Winner by the New York Times Learning Network, one of 35 works from more than 2,500 submissions.
+I'm also interested in the less visible economies of creative work: subtitling, translation, editorial labour and the institutions that decide whose stories circulate.
 
-**Marginalia** was recognised in the Foyle Young Poets of the Year Award, with publication in its 2025 anthology.
-
-I also write poetry and longer-form cultural criticism, with ongoing work on translation, museum interpretation, colonial archives and the economics of creative labour.
-
-[More writing on Substack](https://anwitadpillai.substack.com/)
+<a href="https://anwitadpillai.substack.com/">More essays and dispatches on Substack ↗</a>
 
 ---
 
-## Honours & recognition
+## Selected recognition
 
-<img src="./honours-index.svg" alt="Selected awards and recognition" width="100%" />
+<div align="center">
+<img src="./honours-index.svg" alt="Selected honours, awards and academic recognition" width="100%" />
+</div>
 
-*Selected distinctions, 2024–2026.*
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Year | Recognition |
-|:--|:--|
-| 2026 | John Locke Global Essay Competition — Very High Commendation, Politics; top 1% |
-| 2026 | New York Times Learning Network — Featured Winner |
-| 2026 | Queen's Commonwealth Essay Competition — Silver Award |
-| 2026 | Stanford Mini Fellowship on Molecular Imaging — First-place research presentation |
-| 2026 | Pulitzer Center Local Letters — Selected student speaker |
-| 2025 | John Locke Global Essay Competition — High Commendation, History |
-| 2025 | Queen's Commonwealth Essay Competition — Silver Award |
-| 2025 | Foyle Young Poets — Commended Poet |
-| 2025 | Korea Centre–UniKorea Foundation — National Rank 1 |
-| 2025 | Fountain Magazine Essay Competition — Top Ten |
-| 2025 | Waterman Fund Essay Contest — Finalist |
-| 2025 | Oxford Scholastica Essay Competition — Highly Commended |
-| 2024 | Perse School Aristotelian Award — Highly Commended |
+**WRITING & HUMANITIES**
 
-**Other national recognition:** Ocean Society of India, third place; ICAR–CIFT, first place; National Meteorological Olympiad, Kerala State Rank 2; VVM, top 25 in Kerala; ICAI Commerce Olympiad, All-India Rank 13; Veer Baal Diwas National Poetry Competition, Rank 13; SBI Bank Day, shortlisted finalist.
+- John Locke Institute — Very High Commendation, Politics (2026); High Commendation, History (2025).
+- The New York Times — Featured Winner (2026).
+- Foyle Young Poets — Commended Poet (2025).
+- Queen's Commonwealth Essay Competition — Two-time Silver Award (2025, 2026).
+- Korea Centre–UniKorea Foundation — National Rank 1 (2025).
+
+</td>
+<td width="50%" valign="top">
+
+**RESEARCH & SCIENCE**
+
+- Stanford Mini Fellowship on Molecular Imaging — First place (2026).
+- Waterman Fund Essay Contest — Finalist (2025).
+- Fountain Magazine — Top Ten (2025).
+- Oxford Scholastica — Highly Commended (2025).
+- Perse School Aristotelian Award — Highly Commended (2024).
+- Ocean Society of India — Third place (2024).
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><strong>Complete honours and awards record</strong></summary>
+
+**International**
+
+- **The Fountain Magazine Essay Competition (2025)** — Top Ten, from 79 shortlisted writers.
+- **16th Waterman Fund Essay Contest (2025)** — One of 13 finalists from more than 70 essays.
+- **Perse School Aristotelian Award (2024)** — Highly Commended; top five in Arts and Humanities among 143 international entries.
+- **Oxford Scholastica Essay Competition (2025)** — Highly Commended; top 100 of more than 650 entries.
+- **Queen's Commonwealth Essay Competition (2025, 2026)** — Two Silver Awards across 107,274 combined entries.
+- **John Locke Institute Global Essay Competition (2025, 2026)** — High Commendation in History; Very High Commendation in Politics, top 1% of more than 100,000 entries.
+- **Korea Centre–UniKorea Foundation Essay Competition (2025)** — National Rank 1; ₹15,000 first prize.
+- **EJCA Spring Haiku Contest (2025)** — First Place, Youth category, among 417 entries from 42 countries.
+- **Foyle Young Poets of the Year Award (2025)** — Commended Poet, one of 85 selected from more than 28,300 entries.
+- **Pulitzer Center Local Letters for Global Change (2026)** — One of 27 student speakers selected from approximately 1,800 participants.
+- **The New York Times Learning Network (2026)** — Featured Winner, one of 35 selected from more than 2,500 submissions.
+- **Stanford Mini Fellowship on Molecular Imaging (2026)** — First-place research presentation.
+
+**National**
+
+- **Ocean Society of India Marine Presentation (2024)** — Third place.
+- **Vidyarthi Vigyan Manthan (2024)** — Top 25 in Kerala; State Level Camp qualifier.
+- **ICAR–CIFT 68th Foundation Day Essay Competition (2025)** — First place.
+- **Veer Baal Diwas National Poetry Competition (2025)** — National Rank 13.
+- **National Meteorological Olympiad (2024–25)** — Kerala State Rank 2; national representative.
+- **SBI Bank Day Creative Writing Contest (2026)** — Shortlisted finalist.
+- **ICAI Commerce Olympiad (2024–25)** — All-India Rank 13.
+
+</details>
 
 ---
 
-## Fellowships, initiatives & public engagement
+## Research & experience
 
-### Research and academic programmes
+<details>
+<summary><strong>Research programmes and academic experience</strong></summary>
 
-- Stanford iGEM Bioengineering Research Program — Co-authored a 12-page living bacterial biosensor proposal.
-- UCLA Art MEDified — C.R.A.F.T. Scholar; comparative content analysis of uncertainty in vaccine reporting.
-- SRCC Finance Research Fellowship — Selected from more than 1,500 applicants.
-- Stanford High School Neuroscience Journal Club.
-- NYAS Junior Academy — Founder and team lead, *The Green Screen*.
-- Sci-MI Neuroscience Track.
-- International Youth Neuroscience Association summer course.
+- **Stanford iGEM Bioengineering Research Program** — Co-authored a 12-page living bacterial biosensor proposal.
+- **UCLA Art MEDified** — C.R.A.F.T. Scholar; comparative study of uncertainty in vaccine reporting, with 83.4% inter-coder reliability.
+- **Stanford Mini Fellowship on Molecular Imaging** — Graduate-level seminars and first-place research presentation.
+- **Stanford High School Neuroscience Journal Club** — Peer-reviewed neuroscience reading and discussion.
+- **NYAS Junior Academy** — Founded and lead a six-person international team building *The Green Screen*.
+- **Sci-MI Neuroscience Mentorship Program** — Completed summer research track.
+- **International Youth Neuroscience Association** — Completed six-week summer course.
+- **SRCC Finance Research Fellowship** — Selected from more than 1,500 applicants; research on finance, policy and socioeconomic systems.
+- **Ocean Society of India** — Developed and presented an Ernakulam-focused microplastic mitigation framework.
 
-### Leadership and entrepreneurship
+</details>
 
-- FXB Climate Advocates — Butterfly Balcony Initiative, Kerala.
-- Indiana University Kelley Women's Leadership Institute.
-- Girls With Impact — Business and leadership programme.
-- Kode With Klossy — Led frontend development in a three-person team.
-- Girls Who Code — Fall Pathways.
-- Aksharam — Founder and Editor-in-Chief.
+<details>
+<summary><strong>Leadership, entrepreneurship and editorial roles</strong></summary>
 
-### Editorial and civic work
+- **Aksharam** — Founder and Editor-in-Chief of an upcoming Global South-rooted literary magazine.
+- **Youth Economy Lab** — Correspondent and journal intern.
+- **THE WEEK** — Commissioned freelance writer.
+- **Museum Ethnographers Group** — Contributing writer.
+- **FXB Climate Advocates** — Developed the approved Butterfly Balcony Initiative in Kerala.
+- **Indiana University Kelley School of Business** — Women's Leadership Institute.
+- **Girls With Impact** — Business and leadership programme.
+- **Kode With Klossy** — Web Development Track; led frontend development in a three-person team.
+- **Girls Who Code** — Fall Pathways.
 
-- Youth Economy Lab — Correspondent and journal intern.
-- THE WEEK — Commissioned feature writer.
-- Museum Ethnographers Group — Contributing writer.
-- UNICEF U-Report — Contributor.
-- Smithsonian Transcription Center — Digital volunteer.
-- Kendriya Vidyalaya Ernakulam — Student Support Lead.
+</details>
+
+<details>
+<summary><strong>Volunteering and community work</strong></summary>
+
+- **UNICEF U-Report** — Contributor for 18 months.
+- **Smithsonian Transcription Center** — Digital volunteer transcribing and reviewing archival primary sources.
+- **Kendriya Vidyalaya Ernakulam** — Student Support Lead; peer academic support, school-event coordination and student-facing responsibilities.
+
+</details>
 
 ---
 
-## Work beyond the screen
+## Beyond the screen
 
 **Butterfly Balcony Initiative**  
-An FXB Climate Advocates project in Kerala promoting household pollinator habitats. Introduced 12 plants across 12 varieties, including four host-plant and eight flowering-plant varieties; engaged 10 households and 20 people directly, reached approximately 35 people and shared two educational resources.
+A household pollinator-habitat project in Kerala. Introduced 12 plants across 12 varieties, engaged 10 households and 20 people directly, reached approximately 35 people and shared two educational resources.
 
 **Roots, Reefs, and Restoration**  
-An Ernakulam-focused, ten-intervention microplastic mitigation framework developed for a marine-science competition.
-
-**Pleiades**  
-An upcoming conservation initiative combining environmental storytelling, creative workshops, anthologies and advocacy resources.
+An Ernakulam-focused ten-intervention framework for marine microplastic mitigation, developed for an Ocean Society of India competition.
 
 **Aksharam**  
-An independent literary magazine rooted in the Global South, being developed around ethical publishing, contributor community and fair creative labour.
+An independent literary magazine being built around Global South perspectives, ethical publishing and fair creative labour.
 
----
-
-## The workbench
-
-| Languages | Technologies |
-|:--|:--|
-| Python | React |
-| JavaScript | Node.js |
-| R | Three.js |
-| HTML / CSS | GSAP · Groq API |
-
-**Methods:** NLP · Content analysis · Computational modelling · Agent-based modelling · Data visualisation · Archival research · Qualitative and quantitative analysis.
+**Pleiades**  
+A developing conservation initiative combining environmental storytelling, creative workshops and advocacy.
 
 ---
 
 <div align="center">
 
-[Portfolio](https://anwitadpillai.github.io/portfolio/)　·　
-[Substack](https://anwitadpillai.substack.com/)　·　
-[Instagram](https://www.instagram.com/nirmaathri/)　·　
-[LinkedIn](https://www.linkedin.com/in/anwita-d-pillai/)　·　
-[Email](mailto:anwitadpillai007@gmail.com)
+**THE WORKBENCH**
+
+`Python`　`JavaScript`　`R`　`HTML`　`CSS`  
+`React`　`Node.js`　`Three.js`　`GSAP`　`Groq API`
 
 <br />
 
-<img src="./footer.svg" alt="Nirmaathri — look again." width="100%" />
+*I read footnotes for fun and hold grudges on behalf of dead people.*
 
-<sub>KOCHI, INDIA · AN ONGOING INDEX</sub>
+<br />
+
+<a href="https://anwitadpillai.substack.com/">SUBSTACK</a>
+&nbsp; · &nbsp;
+<a href="https://www.instagram.com/nirmaathri/">INSTAGRAM</a>
+&nbsp; · &nbsp;
+<a href="https://www.linkedin.com/in/anwita-d-pillai/">LINKEDIN</a>
+&nbsp; · &nbsp;
+<a href="mailto:anwitadpillai007@gmail.com">EMAIL</a>
+
+<br /><br />
+
+<img src="./footer.svg" alt="Nirmaathri — look again." width="100%" />
 
 </div>

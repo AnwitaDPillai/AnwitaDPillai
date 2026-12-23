@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="title">
+  <title id="title">Nirmaathri — still looking closer</title>
+  <rect width="1200" height="150" fill="#f1efe9"/>
+  <path d="M0 18H1200 M0 132H1200" stroke="#161614" stroke-opacity=".35"/>
+  <g fill="#161614" font-family="'Courier New', monospace" font-size="12" letter-spacing="3">
+    <text x="34" y="48">END OF FILE / NOT THE END OF THE QUESTION</text>
+    <text x="1166" y="48" text-anchor="end">NIRMAATHRI</text>
+  </g>
+  <text x="34" y="105" fill="#161614" font-family="Georgia, 'Times New Roman', serif" font-size="42">Look again.</text>
+  <path d="M270 91H500" stroke="#BF3928" stroke-width="4"/>
+  <path d="M500 91l16 -9v18z" fill="#BF3928"/>
+  <g fill="#161614" font-family="Arial, Helvetica, sans-serif" font-size="15">
+    <text x="1166" y="104" text-anchor="end">The machinery is underneath.</text>
+  </g>
+</svg>

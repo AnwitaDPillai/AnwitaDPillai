@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+  <title id="title">Nirmaathri — I make the familiar strange</title>
+  <desc id="desc">An editorial masthead on archival cream, with charcoal typography, red annotation marks, catalogue labels and a cropped document-grid motif.</desc>
+  <rect width="1200" height="390" fill="#f1efe9"/>
+  <rect x="18" y="18" width="1164" height="354" fill="none" stroke="#161614" stroke-width="1.2"/>
+  <path d="M18 72H1182 M18 318H1182" stroke="#161614" stroke-opacity=".18"/>
+  <path d="M875 18V372" stroke="#161614" stroke-opacity=".12"/>
+  <g fill="#161614" font-family="'Courier New', monospace" font-size="13" letter-spacing="3">
+    <text x="54" y="52">NIRMAATHRI / FIELD NOTES</text>
+    <text x="1144" y="52" text-anchor="end">VOL. 01 — IN PROGRESS</text>
+    <text x="54" y="348">HISTORY · ECONOMICS · TECHNOLOGY · CULTURE</text>
+    <text x="1144" y="348" text-anchor="end">KOCHI, INDIA</text>
+  </g>
+  <g fill="#161614">
+    <text x="52" y="203" font-family="Georgia, 'Times New Roman', serif" font-size="100" letter-spacing="-5">Nirmaathri</text>
+    <text x="58" y="254" font-family="Arial, Helvetica, sans-serif" font-size="25" letter-spacing=".4">I make the familiar strange.</text>
+  </g>
+  <path d="M58 273H445" stroke="#BF3928" stroke-width="5"/>
+  <path d="M445 273l18 -10v20z" fill="#BF3928"/>
+  <g transform="translate(920 105)">
+    <rect x="0" y="0" width="205" height="154" fill="#161614"/>
+    <rect x="14" y="14" width="177" height="126" fill="none" stroke="#f1efe9" stroke-opacity=".32"/>
+    <g fill="#f1efe9" font-family="'Courier New', monospace">
+      <text x="28" y="42" font-size="10" letter-spacing="2">INDEX / 001</text>
+      <text x="28" y="82" font-size="16">LOOK</text>
+      <text x="28" y="105" font-size="16">CLOSER.</text>
+    </g>
+    <path d="M28 119H158" stroke="#BF3928" stroke-width="3"/>
+  </g>
+  <g fill="none" stroke="#BF3928" stroke-width="2">
+    <circle cx="850" cy="105" r="22"/>
+    <path d="M835 90l30 30M865 90l-30 30"/>
+  </g>
+  <g fill="#BF3928" font-family="'Courier New', monospace" font-size="11" letter-spacing="2">
+    <text x="812" y="145" transform="rotate(-90 812 145)">ANNOTATION</text>
+  </g>
+  <g stroke="#161614" stroke-opacity=".12">
+    <path d="M54 92V300 M65 92V300 M76 92V300"/>
+    <path d="M895 72V318 M907 72V318"/>
+  </g>
+</svg>

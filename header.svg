@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Anwita D Pillai — Nirmaathri">
+  <style>
+    .bg { fill: #f1efe9; }
+    .ink { fill: #161614; font-family: Georgia, 'Times New Roman', serif; }
+    .mono { fill: #161614; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; letter-spacing: 0.14em; }
+    .red { fill: #BF3928; }
+    .rule { stroke: #161614; stroke-width: 1.25; }
+    .rule-red { stroke: #BF3928; stroke-width: 2.5; transition: stroke-dashoffset 0.6s ease, opacity 0.3s ease; }
+    .strike { fill: #BF3928; transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1); transform-origin: center; }
+    svg:hover .strike { transform: scaleX(1.04) skewX(-2deg); }
+    .tag { opacity: 0.85; transition: opacity 0.25s ease; }
+    svg:hover .tag { opacity: 1; }
+  </style>
+
+  <rect class="bg" x="0" y="0" width="1200" height="340" />
+  <rect x="28" y="24" width="1144" height="292" fill="none" stroke="#161614" stroke-width="1.2" />
+
+  
+  <line class="rule" x1="28" y1="68" x2="1172" y2="68" />
+  <text class="mono" x="52" y="53" font-size="12">NIRMAATHRI // ARCHIVAL EDITION</text>
+  <text class="mono" x="1148" y="53" font-size="12" text-anchor="end">FIG. 00 — MASTHEAD</text>
+
+  
+  <g transform="translate(120, 198)">
+    <text class="ink" x="0" y="24" font-size="112" font-weight="700" letter-spacing="-4">ADP</text>
+    <path class="strike" d="M-12,-14 L46,-18 L92,-12 L154,-17 L218,-13 L258,-16 L258,4 L212,7 L150,3 L96,8 L38,4 L-12,7 Z" />
+    <text class="mono red" x="0" y="64" font-size="11">REDACTED / RE-INDEXED</text>
+  </g>
+
+  
+  <line class="rule" x1="418" y1="68" x2="418" y2="316" />
+
+  
+  <text class="ink" x="456" y="158" font-size="78" font-weight="700" letter-spacing="-1.5">Anwita D Pillai</text>
+  <line class="rule-red" x1="458" y1="182" x2="735" y2="182" stroke-dasharray="280" stroke-dashoffset="0" />
+
+  <text class="ink" x="458" y="226" font-size="28" font-style="italic">I make the familiar strange.</text>
+  <text class="mono tag" x="458" y="266" font-size="12.5">HISTORY · ECONOMICS · TECHNOLOGY · POLITICS · CULTURE</text>
+  <text class="mono" x="458" y="294" font-size="11" fill="#BF3928">MONOGRAPH IN PROGRESS: GOLD AS GRAMMAR (~100K WORDS)</text>
+</svg>

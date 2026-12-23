@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 185" width="1200" height="185" role="img" aria-label="Systems and Code Index">
+  <style>
+    .bg { fill: #f1efe9; }
+    .tab { fill: #f1efe9; stroke: #161614; stroke-width: 1.2; transition: fill 0.2s ease; }
+    .item:hover .tab { fill: #BF3928; }
+    .lbl { fill: #161614; font-family: Georgia, serif; font-size: 17px; font-weight: 700; transition: fill 0.2s ease; }
+    .item:hover .lbl { fill: #f1efe9; }
+    .sub { fill: #161614; font-family: ui-monospace, monospace; font-size: 10.5px; transition: fill 0.2s ease; }
+    .item:hover .sub { fill: #f1efe9; }
+  </style>
+
+  <rect class="bg" x="0" y="0" width="1200" height="185" />
+  <line x1="28" y1="36" x2="1172" y2="36" stroke="#161614" stroke-width="1.2" />
+  <text x="28" y="24" font-family="ui-monospace, monospace" font-size="11.5" letter-spacing="0.14em" fill="#161614">
+    02 / COMPUTATIONAL INSTRUMENTS — FILING TABS
+  </text>
+
+  <g class="item" transform="translate(28, 56)">
+    <polygon class="tab" points="0,14 110,14 126,0 222,0 222,108 0,108" />
+    <text class="lbl" x="16" y="48">Disclosure Delta</text>
+    <text class="sub" x="16" y="72">5 INCIDENTS · 30 CLAIMS</text>
+    <text class="sub" x="16" y="92">AI SAFETY AUDIT</text>
+  </g>
+
+  <g class="item" transform="translate(262, 56)">
+    <polygon class="tab" points="0,14 95,14 111,0 222,0 222,108 0,108" />
+    <text class="lbl" x="16" y="48">The Ledger</text>
+    <text class="sub" x="16" y="72">~100 ENTRIES · 2017–2026</text>
+    <text class="sub" x="16" y="92">PEAKS, VALLEYS &amp; STARS</text>
+  </g>
+
+  <g class="item" transform="translate(496, 56)">
+    <polygon class="tab" points="0,14 95,14 111,0 215,0 215,108 0,108" />
+    <text class="lbl" x="16" y="48">Phenotype</text>
+    <text class="sub" x="16" y="72">GAME-THEORY ENGINE</text>
+    <text class="sub" x="16" y="92">EMERGENT COMPETITION</text>
+  </g>
+
+  <g class="item" transform="translate(723, 56)">
+    <polygon class="tab" points="0,14 95,14 111,0 215,0 215,108 0,108" />
+    <text class="lbl" x="16" y="48">Offtrack / Nethernet</text>
+    <text class="sub" x="16" y="72">GROQ · THREE.JS</text>
+    <text class="sub" x="16" y="92">WEB ARCHAEOLOGY</text>
+  </g>
+
+  <g class="item" transform="translate(950, 56)">
+    <polygon class="tab" points="0,14 95,14 111,0 222,0 222,108 0,108" />
+    <text class="lbl" x="16" y="48">Jargonaut &amp; DOTE</text>
+    <text class="sub" x="16" y="72">UPCOMING SYSTEMS</text>
+    <text class="sub" x="16" y="92">OPACITY &amp; CLIMATE DEBT</text>
+  </g>
+</svg>

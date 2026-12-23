@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-label="Selected Honours Metrics">
+  <style>
+    .bg { fill: #161614; }
+    .cream { fill: #f1efe9; font-family: Georgia, serif; }
+    .mono { fill: #f1efe9; font-family: ui-monospace, monospace; opacity: 0.78; }
+    .red { fill: #BF3928; }
+    .cell { transition: transform 0.2s ease; }
+    .cell:hover { transform: translateY(-3px); }
+  </style>
+
+  <rect class="bg" x="0" y="0" width="1200" height="170" />
+  <rect class="red" x="0" y="0" width="1200" height="4" />
+
+  <g class="cell" transform="translate(36, 38)">
+    <text class="cream" x="0" y="44" font-size="40" font-weight="700">Top 1%</text>
+    <text class="mono" x="0" y="72" font-size="11">JOHN LOCKE (2026)</text>
+    <text class="mono" x="0" y="90" font-size="10.5">Very High Comm. · Politics</text>
+  </g>
+
+  <line x1="278" y1="30" x2="278" y2="142" stroke="#f1efe9" stroke-opacity="0.2" />
+
+  <g class="cell" transform="translate(304, 38)">
+    <text class="cream" x="0" y="44" font-size="40" font-weight="700">2× Silver</text>
+    <text class="mono" x="0" y="72" font-size="11">COMMONWEALTH (25–26)</text>
+    <text class="mono" x="0" y="90" font-size="10.5">107,274 entries across 54 nations</text>
+  </g>
+
+  <line x1="564" y1="30" x2="564" y2="142" stroke="#f1efe9" stroke-opacity="0.2" />
+
+  <g class="cell" transform="translate(590, 38)">
+    <text class="cream" x="0" y="44" font-size="40" font-weight="700">1 / 35</text>
+    <text class="mono" x="0" y="72" font-size="11">NYT GROWING UP W/ AI</text>
+    <text class="mono" x="0" y="90" font-size="10.5">2,500+ global submissions</text>
+  </g>
+
+  <line x1="826" y1="30" x2="826" y2="142" stroke="#f1efe9" stroke-opacity="0.2" />
+
+  <g class="cell" transform="translate(852, 38)">
+    <text class="cream" x="0" y="44" font-size="40" font-weight="700">Top 85</text>
+    <text class="mono" x="0" y="72" font-size="11">FOYLE YOUNG POETS</text>
+    <text class="mono" x="0" y="90" font-size="10.5">28,300+ entries · 135 countries</text>
+  </g>
+
+  <line x1="1044" y1="30" x2="1044" y2="142" stroke="#f1efe9" stroke-opacity="0.2" />
+
+  <g class="cell" transform="translate(1066, 38)">
+    <text class="red" x="0" y="44" font-size="40" font-weight="700">1st</text>
+    <text class="mono" x="0" y="72" font-size="11">STANFORD MINI</text>
+    <text class="mono" x="0" y="90" font-size="10.5">Molecular Imaging</text>
+  </g>
+</svg>

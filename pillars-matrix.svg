@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Five Editorial Pillars">
+  <style>
+    .bg { fill: #f1efe9; }
+    .card { fill: #f1efe9; stroke: #161614; stroke-width: 1.25; transition: transform 0.2s ease, fill 0.2s ease; }
+    .pillar:hover .card { fill: #161614; transform: translateY(-4px); }
+    .title { fill: #161614; font-family: Georgia, serif; font-size: 22px; font-weight: 700; transition: fill 0.2s ease; }
+    .pillar:hover .title { fill: #f1efe9; }
+    .idx { fill: #BF3928; font-family: ui-monospace, monospace; font-size: 12px; letter-spacing: 0.12em; }
+    .note { fill: #161614; font-family: ui-monospace, monospace; font-size: 11px; opacity: 0.78; transition: fill 0.2s ease, opacity 0.2s ease; }
+    .pillar:hover .note { fill: #f1efe9; opacity: 1; }
+    .bar { fill: #BF3928; transform: scaleX(0); transform-origin: left; transition: transform 0.25s ease; }
+    .pillar:hover .bar { transform: scaleX(1); }
+  </style>
+
+  <rect class="bg" x="0" y="0" width="1200" height="250" />
+  <text x="28" y="34" font-family="ui-monospace, monospace" font-size="12" letter-spacing="0.14em" fill="#161614">
+    01 / EDITORIAL PILLARS — HOVER TO INSPECT ROOMS OF THE HOUSE
+  </text>
+
+  
+  <g class="pillar" transform="translate(28, 54)">
+    <rect class="card" x="0" y="0" width="216" height="166" />
+    <rect class="bar" x="0" y="0" width="216" height="5" />
+    <text class="idx" x="18" y="36">CAT. 01</text>
+    <text class="title" x="18" y="76">History</text>
+    <text class="note" x="18" y="108">Colonial South Asia,</text>
+    <text class="note" x="18" y="126">archives, marginalia</text>
+    <text class="note" x="18" y="144">&amp; Smithsonians.</text>
+  </g>
+
+  <g class="pillar" transform="translate(258, 54)">
+    <rect class="card" x="0" y="0" width="216" height="166" />
+    <rect class="bar" x="0" y="0" width="216" height="5" />
+    <text class="idx" x="18" y="36">CAT. 02</text>
+    <text class="title" x="18" y="76">Economics</text>
+    <text class="note" x="18" y="108">Shockwaves, climate</text>
+    <text class="note" x="18" y="126">debt, translation</text>
+    <text class="note" x="18" y="144">markets &amp; SRCC.</text>
+  </g>
+
+  <g class="pillar" transform="translate(488, 54)">
+    <rect class="card" x="0" y="0" width="216" height="166" />
+    <rect class="bar" x="0" y="0" width="216" height="5" />
+    <text class="idx" x="18" y="36">CAT. 03</text>
+    <text class="title" x="18" y="76">Technology</text>
+    <text class="note" x="18" y="108">Cellular automata,</text>
+    <text class="note" x="18" y="126">AI safety, imaging</text>
+    <text class="note" x="18" y="144">&amp; web archaeology.</text>
+  </g>
+
+  <g class="pillar" transform="translate(718, 54)">
+    <rect class="card" x="0" y="0" width="216" height="166" />
+    <rect class="bar" x="0" y="0" width="216" height="5" />
+    <text class="idx" x="18" y="36">CAT. 04</text>
+    <text class="title" x="18" y="76">Politics</text>
+    <text class="note" x="18" y="108">Sortition, epistemic</text>
+    <text class="note" x="18" y="126">censorates, refusal</text>
+    <text class="note" x="18" y="144">&amp; power structures.</text>
+  </g>
+
+  <g class="pillar" transform="translate(948, 54)">
+    <rect class="card" x="0" y="0" width="224" height="166" />
+    <rect class="bar" x="0" y="0" width="224" height="5" />
+    <text class="idx" x="18" y="36">CAT. 05</text>
+    <text class="title" x="18" y="76">Culture</text>
+    <text class="note" x="18" y="108">Subtitles, trauma,</text>
+    <text class="note" x="18" y="126">museums, poetry</text>
+    <text class="note" x="18" y="144">&amp; Aksharam.</text>
+  </g>
+</svg>
